@@ -1,0 +1,118 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "634d530a-d834-4523-ab27-a915a42fe292",
+  "location" : "./warehouse/db/yfinance_prices_clean",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1797209608270,
+  "last-column-id" : 10,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "close",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 2,
+      "name" : "date",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 3,
+      "name" : "dividends",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 4,
+      "name" : "high",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 5,
+      "name" : "low",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 6,
+      "name" : "open",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 7,
+      "name" : "stock_splits",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 8,
+      "name" : "volume",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 9,
+      "name" : "_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "ticker",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "jonathantao",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 3595121587813539852,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 3595121587813539852,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 3595121587813539852,
+    "timestamp-ms" : 1797209608270,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1797209602101",
+      "added-data-files" : "1",
+      "added-records" : "20040",
+      "added-files-size" : "588427",
+      "changed-partition-count" : "1",
+      "total-records" : "20040",
+      "total-files-size" : "588427",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1797209602101",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "warehouse/db/yfinance_prices_clean/metadata/snap-3595121587813539852-1-bb5c5764-9871-4d79-860f-4c46c94c54ca.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1797209608270,
+    "snapshot-id" : 3595121587813539852
+  } ],
+  "metadata-log" : [ ]
+}

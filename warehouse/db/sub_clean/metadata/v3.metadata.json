@@ -1,0 +1,308 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "40719c05-64b9-4221-a4c9-0d210c739837",
+  "location" : "./warehouse/db/sub_clean",
+  "last-sequence-number" : 3,
+  "last-updated-ms" : 1797209004010,
+  "last-column-id" : 36,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "adsh",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "cik",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "name",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 4,
+      "name" : "sic",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 5,
+      "name" : "countryba",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "stprba",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "cityba",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "zipba",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "bas1",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "bas2",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "baph",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 12,
+      "name" : "countryma",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 13,
+      "name" : "stprma",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 14,
+      "name" : "cityma",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 15,
+      "name" : "zipma",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 16,
+      "name" : "mas1",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 17,
+      "name" : "mas2",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 18,
+      "name" : "countryinc",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 19,
+      "name" : "stprinc",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 20,
+      "name" : "ein",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 21,
+      "name" : "former",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 22,
+      "name" : "changed",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 23,
+      "name" : "afs",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 24,
+      "name" : "wksi",
+      "required" : false,
+      "type" : "boolean"
+    }, {
+      "id" : 25,
+      "name" : "fye",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 26,
+      "name" : "form",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 27,
+      "name" : "period",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 28,
+      "name" : "fy",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 29,
+      "name" : "fp",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 30,
+      "name" : "filed",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 31,
+      "name" : "accepted",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 32,
+      "name" : "prevrpt",
+      "required" : false,
+      "type" : "boolean"
+    }, {
+      "id" : 33,
+      "name" : "detail",
+      "required" : false,
+      "type" : "boolean"
+    }, {
+      "id" : 34,
+      "name" : "instance",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 35,
+      "name" : "nciks",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 36,
+      "name" : "aciks",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "jonathantao",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 5503933114916707547,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 5503933114916707547,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 1435255153721136783,
+    "timestamp-ms" : 1797206939412,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1797206932271",
+      "added-data-files" : "1",
+      "added-records" : "6516",
+      "added-files-size" : "620086",
+      "changed-partition-count" : "1",
+      "total-records" : "6516",
+      "total-files-size" : "620086",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1797206932271",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "warehouse/db/sub_clean/metadata/snap-1435255153721136783-1-1e3f160f-47d2-4b7e-8e71-027ff4ab8b7c.avro",
+    "schema-id" : 0
+  }, {
+    "sequence-number" : 2,
+    "snapshot-id" : 4562235687535472979,
+    "timestamp-ms" : 1797208101285,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1797208093521",
+      "added-data-files" : "1",
+      "added-records" : "6516",
+      "added-files-size" : "620086",
+      "changed-partition-count" : "1",
+      "total-records" : "6516",
+      "total-files-size" : "620086",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1797208093521",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "warehouse/db/sub_clean/metadata/snap-4562235687535472979-1-156932b2-4fb6-4279-bb1f-7a47b4844058.avro",
+    "schema-id" : 0
+  }, {
+    "sequence-number" : 3,
+    "snapshot-id" : 5503933114916707547,
+    "timestamp-ms" : 1797209004010,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1797208997630",
+      "added-data-files" : "1",
+      "added-records" : "6516",
+      "added-files-size" : "620086",
+      "changed-partition-count" : "1",
+      "total-records" : "6516",
+      "total-files-size" : "620086",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1797208997630",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "warehouse/db/sub_clean/metadata/snap-5503933114916707547-1-be8b2992-5dfd-4fcf-a76a-0352b8432d71.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1797206939412,
+    "snapshot-id" : 1435255153721136783
+  }, {
+    "timestamp-ms" : 1797208101285,
+    "snapshot-id" : 4562235687535472979
+  }, {
+    "timestamp-ms" : 1797209004010,
+    "snapshot-id" : 5503933114916707547
+  } ],
+  "metadata-log" : [ {
+    "timestamp-ms" : 1797206939412,
+    "metadata-file" : "warehouse/db/sub_clean/metadata/v1.metadata.json"
+  }, {
+    "timestamp-ms" : 1797208101285,
+    "metadata-file" : "warehouse/db/sub_clean/metadata/v2.metadata.json"
+  } ]
+}

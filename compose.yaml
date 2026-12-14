@@ -1,0 +1,33 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: project2-postgres
+    environment:
+      POSTGRES_USER: project2
+      POSTGRES_PASSWORD: project2pass
+      POSTGRES_DB: sec_data
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  mongo:
+    image: mongo:7.0
+    container_name: project2-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodata:/data/db
+
+  floci:
+    image: hectorvent/floci:latest
+    container_name: project2-floci
+    ports:
+      - "4566:4566"
+    volumes:
+      - flocidata:/app/data
+
+volumes:
+  pgdata:
+  mongodata:
+  flocidata:
