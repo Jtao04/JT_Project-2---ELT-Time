@@ -1,8 +1,9 @@
+import os
 # extract_edgar_to_s3.py
 from pymongo import MongoClient
 from s3_utils import get_s3_client, write_json_to_s3, write_manifest, today_str
 
-client = MongoClient("mongodb://localhost:27017")
+client = MongoClient(f"mongodb://{os.environ.get('MONGO_HOST', 'localhost')}:27017")
 db = client["project2_raw"]
 
 BASELINE_COUNTS = {"edgar_companyfacts": 40}

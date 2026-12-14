@@ -1,3 +1,4 @@
+import os
 # load_sec_financials.py
 import pandas as pd
 from sqlalchemy import create_engine
@@ -5,7 +6,7 @@ from sqlalchemy import create_engine
 # adjust this path to wherever you unzipped the quarterly SEC data
 DATA_DIR = "2026q3"
 
-engine = create_engine("postgresql+psycopg2://project2:project2pass@localhost:5432/sec_data")
+engine = create_engine(f"postgresql+psycopg2://project2:project2pass@{os.environ.get('PG_HOST', 'localhost')}:5432/sec_data")
 
 TABLES = {
     "sub": "sub.txt",

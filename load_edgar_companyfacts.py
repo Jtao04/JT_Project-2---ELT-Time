@@ -1,3 +1,4 @@
+import os
 # load_edgar_companyfacts.py
 import time
 import pandas as pd
@@ -6,7 +7,7 @@ from pymongo import MongoClient
 
 HEADERS = {"User-Agent": "Jonathan Tao (jonathantao@example.com) - DS4300 class project"}
 
-client = MongoClient("mongodb://localhost:27017")
+client = MongoClient(f"mongodb://{os.environ.get('MONGO_HOST', 'localhost')}:27017")
 db = client["project2_raw"]
 coll = db["edgar_companyfacts"]
 

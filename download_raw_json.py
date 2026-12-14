@@ -1,12 +1,14 @@
-from s3_utils import get_s3_client
+# download_raw_json.py
+from s3_utils import get_s3_client, today_str
 
 s3 = get_s3_client()
 BUCKET = "project2-raw"
+DATE = today_str()
 
 files = {
-    "raw/edgar_companyfacts/2026-12-13/companyfacts.json": "/tmp/companyfacts.json",
-    "raw/yfinance/2026-12-13/yfinance_info.json": "/tmp/yfinance_info.json",
-    "raw/yfinance/2026-12-13/yfinance_prices.json": "/tmp/yfinance_prices.json",
+    f"raw/edgar_companyfacts/{DATE}/companyfacts.json": "/tmp/companyfacts.json",
+    f"raw/yfinance/{DATE}/yfinance_info.json": "/tmp/yfinance_info.json",
+    f"raw/yfinance/{DATE}/yfinance_prices.json": "/tmp/yfinance_prices.json",
 }
 
 for key, local_path in files.items():

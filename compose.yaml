@@ -10,6 +10,11 @@ services:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U project2 -d sec_data"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
   mongo:
     image: mongo:7.0
@@ -18,6 +23,11 @@ services:
       - "27017:27017"
     volumes:
       - mongodata:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
   floci:
     image: hectorvent/floci:latest
@@ -26,6 +36,26 @@ services:
       - "4566:4566"
     volumes:
       - flocidata:/app/data
+
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile.pipeline
+    container_name: project2-pipeline
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      floci:
+        condition: service_started
+    environment:
+      PG_HOST: postgres
+      MONGO_HOST: mongo
+      AWS_ENDPOINT_URL: http://floci:4566
+    volumes:
+      - .:/app
+    working_dir: /app
 
 volumes:
   pgdata:

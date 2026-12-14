@@ -1,9 +1,10 @@
+import os
 # extract_sec_to_s3.py
 import pandas as pd
 from sqlalchemy import create_engine
 from s3_utils import get_s3_client, write_file_to_s3, write_manifest, today_str
 
-engine = create_engine("postgresql+psycopg2://project2:project2pass@localhost:5432/sec_data")
+engine = create_engine(f"postgresql+psycopg2://project2:project2pass@{os.environ.get('PG_HOST', 'localhost')}:5432/sec_data")
 
 TABLES = ["sub", "num", "tag", "pre"]
 
