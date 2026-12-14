@@ -1,0 +1,113 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "cd6ae398-2d69-4759-a463-7a66db0c9625",
+  "location" : "./warehouse/db/curated_bq2_fundamentals_vs_marketcap",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1797210620925,
+  "last-column-id" : 9,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "cik",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "total_assets",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 3,
+      "name" : "total_liabilities",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 4,
+      "name" : "net_income",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 5,
+      "name" : "ticker",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 6,
+      "name" : "longName",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 7,
+      "name" : "sector",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "industry",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "marketCap",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "jonathantao",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 181851115702912803,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 181851115702912803,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 181851115702912803,
+    "timestamp-ms" : 1797210620925,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1797210613427",
+      "added-data-files" : "1",
+      "added-records" : "39",
+      "added-files-size" : "5064",
+      "changed-partition-count" : "1",
+      "total-records" : "39",
+      "total-files-size" : "5064",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1797210613427",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "warehouse/db/curated_bq2_fundamentals_vs_marketcap/metadata/snap-181851115702912803-1-5303ec1c-4d5a-4c98-b9cc-1d6e117d65c1.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1797210620925,
+    "snapshot-id" : 181851115702912803
+  } ],
+  "metadata-log" : [ ]
+}

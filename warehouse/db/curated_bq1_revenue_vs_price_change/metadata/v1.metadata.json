@@ -1,0 +1,143 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "8692fd83-b9aa-4517-8b8a-21ee86bbc523",
+  "location" : "./warehouse/db/curated_bq1_revenue_vs_price_change",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1797210818435,
+  "last-column-id" : 15,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "cik",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "ticker",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "fy",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 4,
+      "name" : "fp",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "end",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 6,
+      "name" : "filed",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 7,
+      "name" : "tag",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "revenue",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 9,
+      "name" : "prior_revenue",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 10,
+      "name" : "revenue_growth_pct",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 11,
+      "name" : "price_at_filing_date",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 12,
+      "name" : "price_at_filing",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 13,
+      "name" : "price_4wk_later_date",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 14,
+      "name" : "price_4wk_later",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 15,
+      "name" : "price_change_pct",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "jonathantao",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 8334758537416553784,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 8334758537416553784,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 8334758537416553784,
+    "timestamp-ms" : 1797210818435,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1797210807628",
+      "added-data-files" : "1",
+      "added-records" : "1812",
+      "added-files-size" : "50197",
+      "changed-partition-count" : "1",
+      "total-records" : "1812",
+      "total-files-size" : "50197",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0",
+      "engine-version" : "3.5.3",
+      "app-id" : "local-1797210807628",
+      "engine-name" : "spark",
+      "iceberg-version" : "Apache Iceberg 1.6.1 (commit 8e9d59d299be42b0bca9461457cd1e95dbaad086)"
+    },
+    "manifest-list" : "warehouse/db/curated_bq1_revenue_vs_price_change/metadata/snap-8334758537416553784-1-b11f0fe9-4560-482b-8d6c-dd19263fd545.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "partition-statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1797210818435,
+    "snapshot-id" : 8334758537416553784
+  } ],
+  "metadata-log" : [ ]
+}
